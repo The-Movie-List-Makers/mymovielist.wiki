@@ -1,0 +1,17 @@
+1. Install MySQL.
+
+2. Run MySQL using the mysql executable in the bin folder: ./mysql -u root -p
+
+3. Create movies.txt file where each line corresponds to a movie entry and each column is separated by a tab and listed in the same order as the movie table. 
+
+4. Enter following commands in the MySQL shell.
+
+   "set global local_infile = 'ON';
+
+   "create database movies;"
+
+   "use movies;"
+
+   "create table movie (movieid VARCHAR(20), type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5));"
+
+   "LOAD DATA LOCAL INFILE 'path to movies.txt file' INTO TABLE movies;
