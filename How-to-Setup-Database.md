@@ -15,3 +15,10 @@
    "create table movie (movieid VARCHAR(20), type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5));"
 
    "LOAD DATA LOCAL INFILE 'path to movies.txt file' INTO TABLE movies;
+
+5. Add mysql connector to dependencies in pom.xml:
+    <dependency>
+        <groupId>mysql</groupId>
+        <artifactId>mysql-connector-java</artifactId>
+        <version>8.0.23</version>
+    </dependency>
