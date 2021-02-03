@@ -17,8 +17,8 @@
    "LOAD DATA LOCAL INFILE 'path to movies.txt file' INTO TABLE movies;
 
 5. Add mysql connector to dependencies in pom.xml:
-    <dependency>
+    "<dependency>
         <groupId>mysql</groupId>
         <artifactId>mysql-connector-java</artifactId>
         <version>8.0.23</version>
-    </dependency>
+     </dependency>"
