@@ -12,11 +12,9 @@
 
    "create database movielist;"
 
-   "use movielist;"
+   "use movielist;" 
 
-   "create table movies (movieid VARCHAR(20), type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5));"
-   
-    "create table movies (id MEDIUMINT NOT NULL AUTO_INCREMENT, type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5), PRIMARY KEY (id));"
+   "create table movies (id MEDIUMINT NOT NULL AUTO_INCREMENT, type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5), PRIMARY KEY (id));"
 
    "LOAD DATA LOCAL INFILE 'path to movies.txt file' INTO TABLE movies;
 
