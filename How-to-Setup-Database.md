@@ -15,6 +15,7 @@
    "use movielist;"
 
    "create table movies (movieid VARCHAR(20), type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5));"
+   "create table movies (type VARCHAR(5), name VARCHAR(20), releasedate DATE, duration SMALLINT, filmrating VARCHAR(5), movieid MEDIUMINT NOT NULL AUTO_INCREMENT);"
 
    "LOAD DATA LOCAL INFILE 'path to movies.txt file' INTO TABLE movies;
 
